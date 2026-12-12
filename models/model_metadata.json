@@ -1,0 +1,26 @@
+{
+    "project": "Industrial Equipment Failure Prediction",
+    "model": "XGBoost",
+    "threshold": 0.7,
+    "dataset": "AI4I 2020 Predictive Maintenance Dataset",
+    "dataset_type": "Simulated",
+    "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "target": "Machine failure",
+    "test_metrics": {
+        "accuracy": 0.9825,
+        "precision": 0.7143,
+        "recall": 0.8088,
+        "f1_score": 0.7586,
+        "pr_auc": 0.7995,
+        "roc_auc": 0.9694
+    },
+    "random_state": 42,
+    "saved_date": "2026-12-12"
+}
